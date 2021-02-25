@@ -7,6 +7,9 @@ Background Research:
 - Remember: I'm not writing too much. This is all to keep track of my understanding.
 - Keep this in mind: when you explain things, don't just give an algebraic formula - but explain the high level idea. (Specifically targeted at ADRess)
 
+Impl:
+- Consider machine learning - since it's good at finding basis (some paper mentioned waves basis functions)
+
 Misc:
 - Don't focus too much on refactoring. If it comes down to getting things working VS refactoring, always choose the former
 - Keep project management brief - just give a screenshot of the (gantt chart). Content is more important
