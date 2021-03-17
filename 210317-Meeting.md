@@ -17,7 +17,8 @@ How does wavelet fit in ADRess?
 - Not very interesting - Replace STFT with wavelet and see the difference 
 
 Phase
-- What is a phase
+- What is a phase?
+
   When we have a sine wave, we can add some value to shift it to the left/right. This is the phase.
 - Fourier analysis also extracts Phase difference. It is captured in the STFT spectrogram. If we wish to get the original signal back from STFT, we would need this phase difference.
 - **Could be important in ADRess, but I don't know yet.**
